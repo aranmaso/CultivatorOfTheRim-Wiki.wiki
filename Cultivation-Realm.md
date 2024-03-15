@@ -8,7 +8,7 @@ Cultivation split into 5 stages. Each stage breakdown into several major realms,
 
 **Qi Cultivating**
 
-**Immortal Ascending**
+**Heaven Ascending**
 
 **Domain Ascending**
 
@@ -75,3 +75,36 @@ Saint Realm, in this stage. in this stage. cultivator can no longer be harmed by
 
 ### Saint King
 Saint Realm, in this stage. in this stage. cultivator can no longer be harmed by mortal, no matter the mean. turret building and trap mean nothing to cultivator in this stage. even mortal with the help of extraordinary weapon wouldn't be able to harm this pawn
+
+
+## Heaven Ascending
+During this stage is where cultivators step into the process of ascending into godhood. The strength of cultivator In this stage is incomparable to those in the Qi Cultivating stage.
+
+### Immortal Ascension
+Immortal Ascension. the second milestone for cultivator, their lifespan are 10 times as long as mortal. and their power has transcend the lower realm, capable of single-handedly destroy a faction base(assuming no cultivator of the same tier are present)
+
+### True Immortal
+the True Immortal realm, revered by many mortal. few has manage to reach this level. those that do has commit an extraordinary deed.
+
+### Immortal Saint
+the peak of Immortal stage. power/sense and Qi barrier greatly improve
+
+### Half-Step God
+half-step into godhood, pawn power almost transcend the heaven and earth.
+
+### True God
+the True God realm, pawn power transcend the heaven and earth, select few manage to reach this realm, those that do has their name spread across the universe.
+
+## Domain Ascending
+This stage is where the pawn entered into a realm beyond normal comprehension. They could affect the world around them with just a mere thought, and laws of the world no longer affect them.  There only one major realm in this stage which is
+
+### Creation Realm
+the final stage of cultivation where cultivator can reach. their power transcend the plain of reality. one that reach this stage are said to nearly become one with the Dao. facing against them is almost impossible. this should be the peak of cultivation, however rumor has it that there still one hidden realm beyond Creation
+
+## Forge Connecting
+Only when a cultivator in the peak of Creation Realm gain acknowledgement of the Primordial Forge can they ever step foot into the territory outside the domain. They could no longer be considered cultivator but as a being
+whose transcend even the peak of Creation realm and even the universe itself, their will could become the 
+will of the universe. This realm consists of only one major realm with no minor realm.
+
+### Outside the Domain
+beyond the universe, and outside the domain, their exist the First Forge. the root of all universe, said to be the true Complete Dao. only those acknowledged by the First Forge and it keeper can step outside the domain

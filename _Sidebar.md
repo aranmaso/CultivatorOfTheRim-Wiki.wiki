@@ -1,1 +1,1 @@
-a
+[Cultivation Realm](https://github.com/aranmaso/CultivatorOfTheRim/wiki/Cultivation-Realm)

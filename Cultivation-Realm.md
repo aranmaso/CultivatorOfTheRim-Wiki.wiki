@@ -22,27 +22,14 @@ Cultivation split into 5 stages. Each stage breakdown into several major realms,
 ### Body Tempering 
 body has been tempered, muscle increased. pawn are stronger than most mortal at this stage.
 
-the stat value added in this realm is
-* MeleeHitChance
-* MeleeDodgeChance
-* AimingDelayFactor
 
 ### Marrow Cleansing
 pawn marrow has been cleansed, improve inner working of pawn body.
 
-immunity added in this realm is
-* Flu
-* Plague
-
-the stat value added in this realm is
-* ImmunityGainSpeed
 
 ### Bone Forging
 pawn bone has been forged, stronger that most mortal. the last stage for a mortal before embarking onto the path of cultivation.
 
-the stat value added in this realm is
-* LifespanFactor
-* totalBleedFactor
 
 ## Qi Cultivating
 

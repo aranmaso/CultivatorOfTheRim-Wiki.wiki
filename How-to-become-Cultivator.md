@@ -4,6 +4,7 @@ there two way to become cultivator.
 
 the first and the simplest way is to let mortal pawn consume a Qi Condensing Pill. 
 ![Qi](https://raw.githubusercontent.com/aranmaso/CultivatorOfTheRim/main/Common/Textures/Things/Items/Pills/CTR_QiCondensingPill/CTR_QiCondensingPill_01.png)
+
 the pill can be made or be bought from Pill Merchant.
 
 2nd way is to consume Tribulation Remnant Pill

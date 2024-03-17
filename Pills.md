@@ -58,7 +58,7 @@ Not for mortal : true
 
 **Name:** Flesh Healing Pill
 
-**Ingredient: **
+**Ingredient:**
 * 5x Healing Item
 * 5x Qi Condensing Item
 
@@ -70,4 +70,34 @@ Not for mortal : true
 * Injury Healing Factor + 50%
 
 **Duration:** 4 hrs.
+
+## Dantian Repair Pill
+
+**Name:** Dantian Repair Pill
+
+**Ingredient:**
+* 5x Immortal Qi
+* 5x Qi Condensing Item
+
+**Required Cultivation:** Nascent Soul or Above.
+
+**Effects:** 
+* Dantian Damage severity - 0.1
+
+**Duration:** Instant
+
+## Cold-Resistance Pill
+
+**Name:** Cold-Resistance Pill
+
+**Ingredient:**
+* 5x Neutral Qi
+* 5x Cold Qi
+
+**Required Cultivation:** Qi Gathering or Above.
+
+**Effects:** 
+* Min Comfortable Temperature - 25c
+
+**Duration:** 6 hrs.
 

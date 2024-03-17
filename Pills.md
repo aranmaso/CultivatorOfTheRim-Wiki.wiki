@@ -101,3 +101,48 @@ Not for mortal : true
 
 **Duration:** 6 hrs.
 
+## Heat-Resistance Pill
+
+**Name:** Heat-Resistance Pill
+
+**Ingredient:**
+* 5x Neutral Qi
+* 5x Fire Qi
+
+**Required Cultivation:** Qi Gathering or Above.
+
+**Effects:** 
+* Max Comfortable Temperature - 25c
+
+**Duration:** 6 hrs.
+
+## Qi-Absorption Pill
+
+**Name:** Qi-Absorption Pill
+
+**Ingredient:**
+* 5x Qi Source
+* 5x Qi Condensing Ingredient
+
+**Required Cultivation:** Qi Gathering or Above.
+
+**Effects:** 
+* Cultivation Speed + 25%
+
+**Duration:** 24 hrs.
+
+## Reflex Pill
+
+**Name:** Reflex Pill
+
+**Ingredient:**
+* 5x Fire Qi
+* 5x Metal Qi
+
+**Required Cultivation:** Nascent Soul or Above.
+
+**Effects:** 
+* Melee Hit Chance x1.25
+* Melee Dodge Chance x1.25
+
+**Duration:** 2 hrs.

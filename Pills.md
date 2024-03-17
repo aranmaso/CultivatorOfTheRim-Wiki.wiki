@@ -9,6 +9,7 @@ Name: Qi Condensing Pill
 Ingredient: 
 * 5x Qi Condensing Ingredient
 * 5x Qi Source
+
 Required Cultivation: Qi Gathering Realm or above.
 
 
@@ -20,4 +21,5 @@ Name: Nascent Qi Pill
 Ingredient: 
 * 15x Qi Condensing Ingredient
 * 5x Nascent Qi
+
 Required Cultivation: Transcendent realm or above.

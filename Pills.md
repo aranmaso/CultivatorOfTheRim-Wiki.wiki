@@ -23,3 +23,27 @@ Ingredient:
 * 5x Nascent Qi
 
 Required Cultivation: Transcendent realm or above.
+
+
+***
+## Saint Qi Pill
+![CTR_SaintQiPill_01](https://github.com/aranmaso/CultivatorOfTheRim/assets/5458052/b3186be7-ab03-4a6b-8350-72e929f40771)
+
+Name: Saint Qi Pill
+Ingredient: 
+* 15x Qi Condensing Ingredient
+* 5x Saint Qi
+
+Required Cultivation: Transcendent realm or above.
+
+
+***
+## Immortal Qi Pill
+![CTR_ImmortalQiPill_01](https://github.com/aranmaso/CultivatorOfTheRim/assets/5458052/9a74182c-af7e-4e40-b487-84e4d3b5f406)
+
+Name: Immortal Qi Pill
+Ingredient: 
+* 15x Qi Condensing Ingredient
+* 5x Immortal Qi
+
+Required Cultivation: Saint King or above.

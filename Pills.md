@@ -5,38 +5,69 @@ variety of pills are added in this mod. down here is the list of pills and their
 ## Qi Condensing Pill
 
 Name: Qi Condensing Pill
+
 Ingredient: 
 * 5x Qi Condensing Ingredient
 * 5x Qi Source
 
 Required Cultivation: Qi Gathering Realm or above.
 
+Not for mortal : false
+
 
 ## Nascent Qi Pill
 
 Name: Nascent Qi Pill
+
 Ingredient: 
 * 15x Qi Condensing Ingredient
 * 5x Nascent Qi
 
 Required Cultivation: Transcendent realm or above.
 
+Not for mortal : true
+
 
 ## Saint Qi Pill
 
 Name: Saint Qi Pill
+
 Ingredient: 
 * 15x Qi Condensing Ingredient
 * 5x Saint Qi
 
 Required Cultivation: Transcendent realm or above.
 
+Not for mortal : true
 
 ## Immortal Qi Pill
 
 Name: Immortal Qi Pill
+
 Ingredient: 
 * 15x Qi Condensing Ingredient
 * 5x Immortal Qi
 
 Required Cultivation: Saint King or above.
+
+Not for mortal : true
+
+# General Pill
+
+## Flesh Healing Pill
+
+**Name:** Flesh Healing Pill
+
+**Ingredient: **
+* 5x Healing Item
+* 5x Qi Condensing Item
+
+**Required Cultivation:** Qi Gathering or Above.
+
+**Effects:** 
+* Bleeding Factor x0.75
+* Natural Healing Factor x1.5
+* Injury Healing Factor + 50%
+
+**Duration:** 4 hrs.
+

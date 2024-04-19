@@ -10,7 +10,7 @@ all weapon and apparel can now spawn with grade. range from
 * Emperor
 * Dao
 
-if a weapon grade hit against target wearing equipment of lower grade. the weapon will deal increased damage corresponding to their grade.
+## if a weapon grade hit against target wearing equipment of lower grade. the weapon will deal increased damage corresponding to their grade.
 
 ### When attacker is not a cultivator
 * Mortal => x1.0
@@ -32,7 +32,7 @@ if a weapon grade hit against target wearing equipment of lower grade. the weapo
 * Emperor => x3.00
 * Dao => x3.5
 
-but if Apparel grade is higher than attacker weapon, and the hit part is covered by said apparel.
+## but if Apparel grade is higher than attacker weapon, and the hit part is covered by said apparel.
 
 ### When attacker is not a cultivator
 * Mortal => x1.0

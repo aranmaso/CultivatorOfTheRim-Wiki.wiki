@@ -19,7 +19,7 @@ if a weapon grade hit against target wearing equipment of lower grade. the weapo
 * Heaven => x1.5
 * Mysterious => x1.75
 * Divine => x2.0
-* Emperor => x 2.25
+* Emperor => x2.25
 * Dao => x2.5
 
 ### When attacker is cultivator
@@ -31,3 +31,25 @@ if a weapon grade hit against target wearing equipment of lower grade. the weapo
 * Divine => x2.5
 * Emperor => x3.00
 * Dao => x3.5
+
+but if Apparel grade is higher than attacker weapon, and the hit part is covered by said apparel.
+
+### When attacker is not a cultivator
+* Mortal => x1.0
+* Ordinary => x0.8
+* Earth => x0.5
+* Heaven => x0.5
+* Mysterious => x0.5
+* Divine => x0.25
+* Emperor => x0.25
+* Dao => x0.10
+
+### When attacker is cultivator
+* Mortal => x1.0
+* Ordinary => x0.95
+* Earth => x0.8
+* Heaven => x0.8
+* Mysterious => x0.8
+* Divine => x0.75
+* Emperor => x0.75
+* Dao => x0.5

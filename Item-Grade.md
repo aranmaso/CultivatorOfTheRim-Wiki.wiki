@@ -1,0 +1,33 @@
+# Item Grade
+all weapon and apparel can now spawn with grade. range from
+
+* Mortal
+* Ordinary
+* Earth
+* Heaven
+* Mysterious
+* Divine
+* Emperor
+* Dao
+
+if a weapon grade hit against target wearing equipment of lower grade. the weapon will deal increased damage corresponding to their grade.
+
+### When attacker is not a cultivator
+* Mortal => x1.0
+* Ordinary => x1.1
+* Earth => x1.25
+* Heaven => x1.5
+* Mysterious => x1.75
+* Divine => x2.0
+* Emperor => x 2.25
+* Dao => x2.5
+
+### When attacker is cultivator
+* Mortal => x1.0
+* Ordinary => x1.1
+* Earth => x1.25
+* Heaven => x1.5
+* Mysterious => x1.75
+* Divine => x2.0
+* Emperor => x 2.25
+* Dao => x2.5

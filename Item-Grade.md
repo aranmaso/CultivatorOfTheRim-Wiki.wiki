@@ -24,10 +24,10 @@ if a weapon grade hit against target wearing equipment of lower grade. the weapo
 
 ### When attacker is cultivator
 * Mortal => x1.0
-* Ordinary => x1.1
-* Earth => x1.25
-* Heaven => x1.5
-* Mysterious => x1.75
-* Divine => x2.0
-* Emperor => x 2.25
-* Dao => x2.5
+* Ordinary => x1.25
+* Earth => x1.5
+* Heaven => x1.75
+* Mysterious => x2.00
+* Divine => x2.5
+* Emperor => x3.00
+* Dao => x3.5

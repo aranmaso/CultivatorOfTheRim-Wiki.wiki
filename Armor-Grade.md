@@ -31,4 +31,11 @@ damage reduction by grade
 * Emperor - 75%
 * Dao - 90%
 
+### Example
+if pawn wear 1 shirt(Ordinary), 1 glove(Mysterious), 1 shoes(Divine). and take attack worth 50 damage
+
+since Divine is the highest grade among all equipped apparel, so final damage reduction is 75%
+
+
+
 damage reduction from armor grade take effect before thing like Incoming Damage Modifier stat.

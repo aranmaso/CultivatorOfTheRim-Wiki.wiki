@@ -15,3 +15,5 @@
 [Armor Grade](https://github.com/aranmaso/CultivatorOfTheRim-Old/wiki/Armor-Grade)
 
 [Cultivation Core](https://github.com/aranmaso/CultivatorOfTheRim-Old/wiki/Cultivation-Core)
+
+[Alchemy Mixing](https://github.com/aranmaso/CultivatorOfTheRim-Old/wiki/Alchemy-Mixing)

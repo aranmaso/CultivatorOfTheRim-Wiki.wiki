@@ -94,4 +94,6 @@ whose transcend even the peak of Creation realm and even the universe itself, th
 will of the universe. This realm consists of only one major realm with no minor realm.
 
 ### Outside the Domain
+*This realm only reachable when MakaiTech is active*
+
 beyond the universe, and outside the domain, their exist the First Forge. the root of all universe, said to be the true Complete Dao. only those acknowledged by the First Forge and it keeper can step outside the domain

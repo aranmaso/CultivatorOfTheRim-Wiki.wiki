@@ -6,6 +6,6 @@
 
 [General Guide How‐To Vol.1](https://github.com/aranmaso/CultivatorOfTheRim-Old/wiki/General-Guide-How%E2%80%90To-Vol.1)
 
-[General Guide How‐To Vol.2](https://github.com/aranmaso/CultivatorOfTheRim-Old/wiki/Damage-Calculation)
+[General Guide How‐To Vol.2](https://github.com/aranmaso/CultivatorOfTheRim-Old/wiki/General-Guide-How%E2%80%90To-Vol.2)
 
 [Item Grade](https://github.com/aranmaso/CultivatorOfTheRim/wiki/Item-Grade)

@@ -57,7 +57,7 @@ through sheer will power and the power of one own body, a cultivator has take a 
 breaking the barrier of upper realm into the immortal realm with only one own body, their flesh and blood has gained the immortal quality. Martial Transcendent is equivalent to qi cultivator at True Immortal realm.
 
 ### Physical Body's Eight Gates
-opening the eight gate of one own body, breaking the absolute limit placed by the will of Heavenly Dao, inch closer to godhood through the power of body building, at this stage body cultivator are capable of tearing through the void with their body, traversing large distant in an instant.Physical Body's Eight Gates are equivalent to qi cultivator at Half-Step God realm
+opening the eight gate of one own body, breaking the absolute limit placed by the will of Heavenly Dao, inch closer to godhood through the power of body building, at this stage body cultivator are capable of tearing through the void with their body, traversing large distant in an instant. Physical Body's Eight Gates are equivalent to qi cultivator at Half-Step God realm
 
 ### Dharma Body
 the near perfection state of body, turning their very being into a Dhama body. their mind are perfectly immune to mental break, body regenerate at impossible speed, shattering sea and continent alike. Dhama Body are equivalent to qi cultivator at True God realm.

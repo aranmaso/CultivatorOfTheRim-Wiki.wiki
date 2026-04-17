@@ -2,6 +2,7 @@
 
 # Qi Cultivating
 to being the path of Qi Cultivation, first pawn must consume a Tribulation Remnant, or a Qi-Condensing Pill.
+
 Tribulation Remnant can be acquired by visiting spot that been struck by lightning, there a small chance a tribulation remnant will be left behind. the lightning doesn't have to be natural, artificial lightning work to(so long as it come from the sky. ie. modded ability that summon lightning)
 
 Qi-Condensing pill can either be made by a skilled alchemist, or be bought from Pill Trader.
@@ -10,6 +11,7 @@ Qi Cultivating is relatively simply, pawn just meditate, and they will passively
 
 # Body Cultivation
 to begin the path of Body Cultivation, first pawn must consume Body tempering pill.
+
 Body Cultivation is special, they are much more powerful compare to Qi Cultivator of similar level, their body have several times more HP. their melee damage factor is a lot higher, and they also have incredibly high regeneration.
 
 and mainly, their breakthrough never fail, and will never incur heavenly tribulation

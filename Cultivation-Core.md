@@ -13,5 +13,5 @@ if Qi cultivator of the same or higher cultivation realm consume it, they will g
 same as above, when cultivator of True Immortal and above, they will drop an Immortal Core instead,
 if Qi cultivator of the same or higher cultivation realm consume it, they will gain a portion of the beast core as cultivation progress.
 
-# Warning 
+# !!! Warning !!!
 if Qi Cultivator realm are 4 realm below, there 50% chance they will fall into coma, and 25% chance they explode on the spot. 

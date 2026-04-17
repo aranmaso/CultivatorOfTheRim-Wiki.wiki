@@ -1,5 +1,7 @@
 # Item Grade
-all weapon and apparel can now spawn with grade. range from
+
+# Weapon Grade
+all weapon and apparel can spawn with grade.
 
 * Mortal
 * Ordinary
@@ -10,9 +12,7 @@ all weapon and apparel can now spawn with grade. range from
 * Emperor
 * Dao
 
-if a weapon grade hit against target wearing equipment of lower grade. the weapon will deal increased damage corresponding to their grade.
-
-**When attacker is not a cultivator**
+as weapon, Item Grade apply a multiplier to their out going damage(after armor reduction). the multiplier apply as follow.(o)
 * Mortal => x1.0
 * Ordinary => x1.1
 * Earth => x1.25
@@ -22,19 +22,16 @@ if a weapon grade hit against target wearing equipment of lower grade. the weapo
 * Emperor => x2.25
 * Dao => x2.5
 
-**When attacker is cultivator**
-* Mortal => x1.0
-* Ordinary => x1.25
-* Earth => x1.5
-* Heaven => x1.75
-* Mysterious => x2.00
-* Divine => x2.5
-* Emperor => x3.00
-* Dao => x3.5
+note the Green text showing that this Item with Earth grade, have x1.25 modifier.
 
-but if Apparel grade is higher than attacker weapon, and the hit part is covered by said apparel, the incoming damage will be lowered.
+<img width="643" height="389" alt="Screenshot 2026-04-17 073308" src="https://github.com/user-attachments/assets/c4fb80a0-e151-4a4a-ab90-02b059350239" />
 
-**When attacker is not a cultivator**
+# Apparel Grade
+as Apparel, Item Grade determine the damage reduction. this have to mode
+
+### Singular mode. 
+enabled by default in mod setting. in this mode, only one Apparel with the highest grade will take effect.
+
 * Mortal => x1.0
 * Ordinary => x0.8
 * Earth => x0.5
@@ -44,12 +41,19 @@ but if Apparel grade is higher than attacker weapon, and the hit part is covered
 * Emperor => x0.25
 * Dao => x0.10
 
-**When attacker is cultivator**
-* Mortal => x1.0
-* Ordinary => x0.95
-* Earth => x0.8
-* Heaven => x0.8
-* Mysterious => x0.8
-* Divine => x0.75
-* Emperor => x0.75
-* Dao => x0.5
+note the Green text showing that this Item with Heaven grade, have x0.5 modifier.
+
+<img width="689" height="224" alt="image" src="https://github.com/user-attachments/assets/db8892c0-e4c4-4624-be2f-f3e09d05b116" />
+
+### Multiplicative mode. 
+in this mode, all apparel will stack multiplicatively, 
+
+IE.T-Shirt Earth grade(x0.85), Pant with Mysterious grade(x0.8), Helmet with Dao grade(x0.5)
+will result in = 100% * 0.85 * 0.8 * 0.5 = 34% damage received.
+
+the image below show Helmet with Heaven grade. which give x0.825 to the modifier
+<img width="685" height="224" alt="image" src="https://github.com/user-attachments/assets/d4d79b91-2e51-4d9e-af08-a3824d475b50" />
+
+# Final Calculation
+during final calculation, the final damage will be
+Base Damage x Weapon Grade Modifier x Armor Grade Modifier.

@@ -17,3 +17,5 @@
 [Cultivation Core](https://github.com/aranmaso/CultivatorOfTheRim-Old/wiki/Cultivation-Core)
 
 [Alchemy Mixing](https://github.com/aranmaso/CultivatorOfTheRim-Old/wiki/Alchemy-Mixing)
+
+[Pro and Con](https://github.com/aranmaso/CultivatorOfTheRim-Old/wiki/Pro-and-Con-of-cultivation-path)

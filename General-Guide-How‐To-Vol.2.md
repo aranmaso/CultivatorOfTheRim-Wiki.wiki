@@ -20,8 +20,12 @@ however, before Saint realm, mortal are still able to overcome the damage penalt
 
 when two cultvator fight, if two are in the same realm(or same realm power), the one with higher stage will do 25% more damage, while the one with lower stage will do 25% less damage.
 
-if the two realm differ in realm power, and they are at or above Core Shaping realm power. by default, if the attacker are 4 realm below the opponent, they will do 0% damage, otherwise the damage calculation will be
+if the two realm differ in realm power, and they are at or above Core Shaping realm power. by default, if the attacker are 4 realm below the opponent, 
+
+they will do 0% damage, otherwise the damage calculation will be
+
 original damage / realm power different.
+
 if attacker realm are 4 higher than opponent, they will do 200% damage, otherwise they will do up to 150% damage based on realm power different.
 
 ## Qi Damage

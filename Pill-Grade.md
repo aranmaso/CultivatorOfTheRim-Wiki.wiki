@@ -7,4 +7,5 @@ pill grade split into the following categories
 * Mysterious
 * Divine
 * Emperor
+
 for most pill, the pill grade determine how long the effect last.

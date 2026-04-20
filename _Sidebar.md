@@ -9,9 +9,12 @@
 [General Guide How‐To Vol.2 - Damage Calculation](https://github.com/aranmaso/CultivatorOfTheRim-Old/wiki/General-Guide-How%E2%80%90To-Vol.2)
 
 [General Guide How‐To Vol.3 ‐ Armor Grade](https://github.com/aranmaso/CultivatorOfTheRim-Old/wiki/General-Guide-How%E2%80%90To-Vol.3-%E2%80%90-Item-Grade)
+
 [Qi Source](https://github.com/aranmaso/CultivatorOfTheRim-Wiki/wiki/Qi-Source)
 
 [Item Grade](https://github.com/aranmaso/CultivatorOfTheRim/wiki/Item-Grade)
+
+[Pill Grade](https://github.com/aranmaso/CultivatorOfTheRim-Wiki/wiki/Pill-Grade)
 
 [Armor Grade](https://github.com/aranmaso/CultivatorOfTheRim-Old/wiki/Armor-Grade)
 
